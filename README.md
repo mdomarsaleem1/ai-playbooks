@@ -12,6 +12,10 @@ Companion files for [AI Playbooks](https://mdomarsaleem.substack.com/), a newsle
 
 Each folder under `posts/` is named by year, month and topic, and holds a README that explains what is inside, the files themselves, and an `assets/` folder for images.
 
+## Style guide
+
+Every post and companion folder follows the [AI Playbooks style guide](STYLE.md): voice, post structure, exhibit design, folder layout and a pre-publish checklist.
+
 ## License
 
 Content is shared under the [Creative Commons Attribution 4.0 International license](LICENSE). You can copy and adapt it for any purpose with credit to AI Playbooks.
