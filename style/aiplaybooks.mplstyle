@@ -1,0 +1,26 @@
+# AI Playbooks exhibit style for matplotlib. Use with plt.style.use("style/aiplaybooks.mplstyle").
+font.family: Inter, DejaVu Sans
+text.parse_math: False
+text.color: 1A1A1A
+axes.labelcolor: 1A1A1A
+axes.edgecolor: DDDDDD
+axes.linewidth: 0.8
+axes.spines.top: False
+axes.spines.right: False
+axes.spines.left: False
+axes.grid: False
+axes.titlesize: 17
+axes.titleweight: semibold
+axes.titlelocation: left
+axes.prop_cycle: cycler('color', ['1F5FBF', 'B9B9AE', '5F6368', 'D9534F'])
+xtick.color: 5F6368
+ytick.color: 1A1A1A
+xtick.labelsize: 10
+ytick.labelsize: 11
+ytick.left: False
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+savefig.dpi: 200
+savefig.bbox: tight
+savefig.pad_inches: 0.15
