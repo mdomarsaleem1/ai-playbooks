@@ -6,7 +6,7 @@ This guide sets the writing and design standard for every AI Playbooks post and 
 
 - Write as a practitioner who has done the work. The reader should sense real failure modes and know where the money sits.
 - State a judgment directly when the evidence supports it, and label estimates as estimates with a confidence level.
-- Credit what teams already do well before naming the gap, because fairness earns the right to critique.
+- Credit what teams already do well before naming the gap, because fairness earns the right to critique. Do it with a fact ("its weekly reports are good"), not a "X is not the problem" line.
 - Put a revenue lens on every business argument: where the money is, which decision moves it, and how success is measured in dollars.
 - Name the point where extra effort stops paying, and say plainly when a proposal has gone past it.
 
@@ -29,16 +29,38 @@ Every post is a story with one spine: a single dollar, decision or household tha
 | --- | --- |
 | Title | States an imperative or a counterintuitive claim, with one concrete number where possible. No clickbait: the post must pay off the title in its first exhibit. |
 | Subtitle | One line that promises what the reader leaves with. |
-| Hook | Open on a tension between what readers assume and what the evidence shows, made concrete with one number or scene, then state the question the post answers, all within the first three sentences. |
+| Hook | Open on a tension between what readers assume and what the evidence shows, made concrete with one number or scene, within the first three sentences. Let the number imply the question; never write "The question is". |
 | Thesis | One paragraph near the top that names the moves the post will make. |
-| Body | Three or four sections. Each heading makes a claim. When sections run in parallel, pair a short theme with the claim, separated by a colon ("Math: Size the opportunity before building"). Each section opens with its conclusion and hands a question to the next. |
+| Body | Three or four sections. Each heading makes a claim. When sections run in parallel, pair a short theme with the claim, separated by a colon ("Math: Size the opportunity before building"). Each section opens with its point. |
 | Story | One practitioner or worked example that runs through the whole post, plus at most two short anonymized proof points from real, cited evidence. |
-| Close | Three short principles, each a bold lead-in of a few words followed by one sentence, then one closing line on where the argument leads. Never a summary or a sermon. |
+| Close | End on the reader's next step, something they can do this week, or on the last beat of the story (section 3a). No bold principles, no summary and no sermon. |
 
 - Length: 800 to 1,200 words of prose. Longer means two posts.
 - Every number has a source or is framed as a judgment. Every cited statistic carries its date, and its sample size where the source publishes one.
 - Avoid repeating a sentence shape on a schedule, such as the same punchy closer at the end of every section.
 - Avoid forced triads. Let the content decide how long a list is.
+
+## 3a. Sounding human
+
+Readers spot machine-written prose by its habits, not its facts. The first two AI Playbooks drafts averaged about 29 of these habits per 1,000 words, and the McKinsey article measured for comparison had 8. Keep a draft under 10 per 1,000, measured with [style_tells.py](style/style_tells.py).
+
+**Banned framings.** Do not announce a point before making it. Cut: "The question that matters is", "The constraint is rarely X; it is Y", "A useful test is", "The practical starting point is", "The deciding question is", "The binding requirement is", "X shows the arithmetic", "useful rather than decorative", "which means the advantage shifts", "Together, the moves...", "at its core", "in other words", "the reality is", "here is why".
+
+**Empty intensifiers.** Drop "genuine", "significant", "clearly", "credible", "honest", "sound", "disciplined", "practical", "actually", "robust", "meaningful", "crucial". Replace each with the number or fact that earns it, or cut it.
+
+**Openings.** Open a paragraph on the example or the number, not on an abstract claim about the topic. "At the retailer, four million members receive each offer" beats "The retailer shows the arithmetic."
+
+**Endings.** End a paragraph on its last fact. Never add a moral, a "which raises confidence" tail or a line about what the paragraph proved.
+
+**Contrasts.** At most one "rather than" or "X, not Y" reframe and one ", while" contrast per section.
+
+**Close.** End the post on the reader's next step, written as something they can do this week, or on the last beat of the story. No bold principles, no summary of the moves, no line about what will compound or decide the future.
+
+**Numbers.** Write figures as numerals ($600,000, 12,000 buyers, 15 percent). Spell out only one to nine and numbers that open a sentence.
+
+**People.** Put people in the story: the stylists, the marketing team, the manager who owns the system. A paragraph whose only subject is "the template", "the company" or "the initiative" reads as generated.
+
+**Shape.** Let paragraph length follow the content. A two-sentence paragraph is fine when it carries one fact.
 
 ## 4. Exhibits
 
@@ -122,7 +144,7 @@ These bands come from measuring 15 McKinsey articles published in 2026 for struc
 | Piece length | 900 to 1,200 words | median 2,300 |
 | Paragraph | 3 to 5 sentences, 55 to 85 words | 4 sentences, 76 words |
 | Median sentence | 17 to 22 words | 20 |
-| Sentences over 30 words | 8% to 15% | 13% |
+| Sentences over 30 words | 3% to 15% | 13% |
 | Sentences under 12 words | at most 20% | 15% |
 | Passive sentences | at most 10% | 9% |
 | Compound sentences joined by "and" or "but" | at most 15% | 9% |
@@ -131,9 +153,10 @@ These bands come from measuring 15 McKinsey articles published in 2026 for struc
 | Nominalizations ("-tion", "-ment" nouns) | at most 7 per 100 words | 8 |
 | Hedge words | at most 8 per 1,000 (house rule) | 15 |
 | First person | none (house rule) | 1.8 per 1,000 |
-| Reading grade (Flesch-Kincaid) | 11 to 13 | 14 |
+| Reading grade (Flesch-Kincaid) | 9 to 12 | 14 |
 | Headings | 3 to 4.5 per 1,000 words | 3.3 |
 | Exhibits | 1 to 3 per 1,000 words | 0.9 |
+| Machine-writing habits ([style_tells.py](style/style_tells.py)) | under 10 per 1,000 words | 8 (one article) |
 
 Connect ideas with "because", "which" and "so" rather than stacking clauses with "and". Use "can" only for a real capability. Combine runs of short declarative sentences into one sentence with a clear cause or contrast.
 
@@ -147,7 +170,7 @@ Connect ideas with "because", "which" and "so" rather than stacking clauses with
 6. Examples are retail or fictional, with no employer-specific details or internal figures.
 7. The companion folder exists, its links open signed out, and the post links to it.
 8. The prose has been cut by at least 20% from the first full draft and read aloud once.
-9. The close ends on three bold principles and one line on where the argument leads, not a summary.
+9. The close ends on a next step or a story beat, and style_tells.py reports under 10 habits per 1,000 words.
 10. The draft passes the measured targets in section 7.
 
 ## 9. Design kit
@@ -164,6 +187,7 @@ The [style](style) folder holds the visual system so every exhibit and page matc
 | [make_samples.py](style/make_samples.py) | Builds the four samples below from fictional figures |
 | [samples](style/samples) | One finished example of each exhibit type |
 | [restyle_archify.py](style/restyle_archify.py) | Turns an archify SVG export into a post exhibit in archify's native style, cropped, with the action title, subtitle and note (needs cairosvg, Pillow and the JetBrains Mono font) |
+| [style_tells.py](style/style_tells.py) | Counts machine-writing habits per 1,000 words (stock framings, empty intensifiers, moral closers, bold-principle closes) and lists each hit with `--examples`; style_metrics.py reports the same count |
 | [style_metrics.py](style/style_metrics.py) | Measures a draft against the targets in section 7 (needs spaCy and en_core_web_sm) |
 
 To make a new exhibit, copy `exhibits.py` and `aiplaybooks.mplstyle` next to your script, call the helper that fits the message, and write the action title before anything else.
