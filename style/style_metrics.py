@@ -64,6 +64,16 @@ def metrics(path: str) -> dict:
         "long_words_share": round(100 * sum(syl(w.text) >= 3 for w in words) / W),
     }
 
+def with_tells(path: str) -> dict:
+    m = metrics(path)
+    try:
+        sys.path.insert(0, __file__.rsplit("/", 1)[0] if "/" in __file__ else ".")
+        from style_tells import tells
+        m["machine_habits_per_1k"] = tells(open(path).read())["tells_per_1k_excl_triads"]
+    except ImportError:
+        pass
+    return m
+
 if __name__ == "__main__":
-    out = {p.split("/")[-1]: metrics(p) for p in sys.argv[1:]}
+    out = {p.split("/")[-1]: with_tells(p) for p in sys.argv[1:]}
     print(json.dumps(out, indent=1))
