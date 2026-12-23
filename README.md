@@ -7,6 +7,7 @@ Companion files for [AI Playbooks](https://mdomarsaleem.substack.com/), a newsle
 | Folder | Post | What is inside |
 | --- | --- | --- |
 | [2026-12-wealth-review](posts/2026-12-wealth-review) | The millionaire household that can use only a quarter of its money | A top-down wealth review template for a fictional household, a prompt to build your own, and the four exhibits |
+| [2026-12-data-to-revenue](posts/2026-12-data-to-revenue) | Why most AI gains never reach the P&L | An AI initiative lifecycle review (Money, Math, Machine, Measure, Portfolio) for a fictional retailer, a prompt to run your own, and the four exhibits |
 
 ## How folders are organized
 
@@ -14,7 +15,7 @@ Each folder under `posts/` is named by year, month and topic, and holds a README
 
 ## Style guide
 
-Every post and companion folder follows the [AI Playbooks style guide](STYLE.md): voice, post structure, exhibit design, folder layout and a pre-publish checklist. The [style](style) folder holds the logo, palette, publication design, chart style file, exhibit helpers and samples. The [style](style) folder holds the logo, palette, publication design, chart style file, exhibit helpers and samples.
+Every post and companion folder follows the [AI Playbooks style guide](STYLE.md): voice, post structure, exhibit design, folder layout and a pre-publish checklist. The [style](style) folder holds the logo, palette, publication design, chart style file, exhibit helpers and samples.
 
 ## License
 
