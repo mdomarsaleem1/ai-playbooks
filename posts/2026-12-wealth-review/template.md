@@ -12,7 +12,7 @@ This template reviews a household’s finances the way a good private wealth adv
 
 *Template note: one paragraph for where the household stands, then exactly three problems in order of urgency, each with its number. Someone who reads only this section should know what to do first.*
 
-The Alders’ net worth is about $1.15M, and the part they can actually spend, invest or lose is about $794K. Organic growth, which leaves out accounts linked for the first time, averaged about $75K a year from 2024 to 2026, almost all of it from saving, which puts them on track for work-optional at about 58 rather than 55.
+The Alders’ net worth is about $1.15M. About $794K of it can fund their plans, and only $274K of that can be reached within days without tax or penalty. Organic growth, which leaves out accounts linked for the first time, averaged about $75K a year from 2024 to 2026, almost all of it from saving, which puts them on track for work-optional at about 58 rather than 55.
 
 The first problem is protection. Their future earnings, worth roughly $3M in today’s money (60% confidence), are their largest asset, and only $380K of it is insured through Jordan’s employer. Casey has no life or disability cover, and their 2016 will names no guardian for their child. This comes ahead of every investment decision.
 
@@ -162,7 +162,7 @@ The Alders save about a quarter of gross income, almost all of it automatically,
 
 *Template note: rank by what a bad outcome would cost multiplied by how likely it is, not by how interesting the problem is. Give each item its cost to fix.*
 
-1. **Uninsured income.** A death or disability would leave the survivor with a $430K mortgage and about $794K of reachable assets against roughly $3M of lost earnings. Cost to fix: about $2K to $4K a year.
+1. **Uninsured income.** A death or disability would leave the survivor with a $430K mortgage and about $794K of plan-able assets, only $274K of it reachable within days, against roughly $3M of lost earnings. Cost to fix: about $2K to $4K a year.
 2. **One company on both sides of the ledger.** Northfield pays Jordan’s salary and makes up 20% of plan-able assets; a bad year for the company hits income and savings together.
 3. **No guardian named.** The 2016 will predates the child, so a court would choose. Cost to fix: a few hundred to a few thousand dollars.
 4. **Thin, variable cash.** Cash covers 4.4 months against a six-month need, and a slow quarter for Casey stops new saving entirely.
