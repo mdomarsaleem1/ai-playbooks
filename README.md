@@ -1,37 +1,19 @@
-# Top-down wealth review: template and prompt
+# AI Playbooks
 
-A household money review in the order a good private wealth advisor would use: the answer first, then the evidence, then a ranked 90-day plan. It leads with three exhibits that carry most of the insight.
+Companion files for [AI Playbooks](https://mdomarsaleem.substack.com/), a newsletter of practitioner playbooks for turning data and AI into measurable money. Each post that ships with a template, a prompt or data gets its own folder here.
 
-![Scorecard](assets/exhibit-1-scorecard.png)
+## Posts
 
-## What is here
+| Folder | Post | What is inside |
+| --- | --- | --- |
+| [2026-12-wealth-review](posts/2026-12-wealth-review) | The millionaire household that can use only a quarter of its money | A top-down wealth review template for a fictional household, a prompt to build your own, and the four exhibits |
 
-| File | What it is |
-| --- | --- |
-| [template.md](template.md) | The full template, filled in for a fictional household (the Alders): scorecard, every asset sorted by whether it can be used, growth by year against benchmarks, area-by-area review, ranked plan, steelman, assumptions and sources |
-| [prompt.md](prompt.md) | A prompt that walks an AI assistant through producing the same review from your own account exports |
-| [assets/](assets) | The four exhibits as images |
+## How folders are organized
 
-## How to use it
+Each folder under `posts/` is named by year, month and topic, and holds a README that explains what is inside, the files themselves, and an `assets/` folder for images.
 
-1. Read the template once to see what each section must answer.
-2. Copy the prompt into an AI assistant, attach your own exports with account numbers removed, and answer its questions before it drafts.
-3. Check every estimate and manual entry before you act on it.
+## License
 
-## The three exhibits
+Content is shared under the [Creative Commons Attribution 4.0 International license](LICENSE). You can copy and adapt it for any purpose with credit to AI Playbooks.
 
-1. **Scorecard:** one grade per area, set against what the household needs.
-2. **Usable money:** every asset sorted into usable now, usable later, earmarked, or not usable for plans.
-3. **Organic growth:** reported change split into one-offs, saving and markets, then held against benchmarks.
-
-![Usable money](assets/exhibit-2-usable-money.png)
-
-![Organic growth](assets/exhibit-3-organic-growth.png)
-
-![Benchmarks](assets/exhibit-4-benchmarks.png)
-
-Written up on [AI Playbooks](https://mdomarsaleem.substack.com/).
-
----
-
-*Every name, account and figure for the Alder household is fictional. This is education, not individual financial, tax or legal advice.*
+*Examples use fictional figures. Nothing here is individual financial, tax or legal advice.*
