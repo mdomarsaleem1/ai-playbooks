@@ -73,6 +73,16 @@ At least one exhibit per major claim, and at most four per post.
 - Export PNG at 200 dpi, about 2,000 px wide, with tight margins.
 - Charts: horizontal bars for comparisons, stacked or waterfall bars for decomposition, and plain tables when exact values matter. No pie charts.
 
+**Flow diagrams**
+- Draw every process, loop or sequence with [archify](https://github.com/tt-a1i/archify) and keep its native look from the archify GitHub examples: the classic preset, JetBrains Mono labels, its own type colors and its legend. Do not recolor flows to the chart palette.
+- Write the flow as an archify JSON file in the post's folder, export it with `archify export-svg <type> <file>.json <name> --theme light --preset classic`, then run [restyle_archify.py](style/restyle_archify.py) to crop it and add the action title, subtitle and note in Inter.
+- Keep a flow to seven nodes or fewer with at most one feedback loop, and label every arrow with a one-word verb ("sized", "funded").
+- Name legend entries in the reader's words ("Move", "Decision gate"), not archify's defaults.
+
+**Reference tables**
+- When a reader needs a lookup rather than a finding, such as the parts of a system or a definition list, use a plain table image: two or three columns, a bold first column, hairline rules and no fill.
+- Place each exhibit directly under the heading or the paragraph that cites it, never in a block at the end.
+
 ## 5. Publication design
 
 The Substack site uses the same system so posts and exhibits look like one product.
@@ -153,6 +163,7 @@ The [style](style) folder holds the visual system so every exhibit and page matc
 | [exhibits.py](style/exhibits.py) | Helpers for bar, waterfall, table and scorecard exhibits with title, subtitle and source line built in |
 | [make_samples.py](style/make_samples.py) | Builds the four samples below from fictional figures |
 | [samples](style/samples) | One finished example of each exhibit type |
+| [restyle_archify.py](style/restyle_archify.py) | Turns an archify SVG export into a post exhibit in archify's native style, cropped, with the action title, subtitle and note (needs cairosvg, Pillow and the JetBrains Mono font) |
 | [style_metrics.py](style/style_metrics.py) | Measures a draft against the targets in section 7 (needs spaCy and en_core_web_sm) |
 
 To make a new exhibit, copy `exhibits.py` and `aiplaybooks.mplstyle` next to your script, call the helper that fits the message, and write the action title before anything else.
