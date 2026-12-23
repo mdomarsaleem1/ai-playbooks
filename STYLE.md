@@ -29,14 +29,14 @@ Every post is a story with one spine: a single dollar, decision or household tha
 | --- | --- |
 | Title | States an imperative or a counterintuitive claim, with one concrete number where possible. No clickbait: the post must pay off the title in its first exhibit. |
 | Subtitle | One line that promises what the reader leaves with. |
-| Hook | A concrete scene, startling number or contrarian statement within the first three sentences. |
+| Hook | Open on a tension between what readers assume and what the evidence shows, made concrete with one number or scene, then state the question the post answers, all within the first three sentences. |
 | Thesis | One paragraph near the top that names the moves the post will make. |
-| Body | Three or four numbered sections. Each heading makes a claim ("Size the prize before writing any code"), never a topic label ("Sizing"). Each section opens with its conclusion and hands a question to the next. |
-| Story | One practitioner or worked example that runs through the whole post. |
-| Close | Where the argument leads over the next few years and the one decision to make now. Never a summary or a sermon. |
+| Body | Three or four sections. Each heading makes a claim. When sections run in parallel, pair a short theme with the claim, separated by a colon ("Math: Size the opportunity before building"). Each section opens with its conclusion and hands a question to the next. |
+| Story | One practitioner or worked example that runs through the whole post, plus at most two short anonymized proof points from real, cited evidence. |
+| Close | Three short principles, each a bold lead-in of a few words followed by one sentence, then one closing line on where the argument leads. Never a summary or a sermon. |
 
 - Length: 800 to 1,200 words of prose. Longer means two posts.
-- Every number has a source or is framed as a judgment.
+- Every number has a source or is framed as a judgment. Every cited statistic carries its date, and its sample size where the source publishes one.
 - Avoid repeating a sentence shape on a schedule, such as the same punchy closer at the end of every section.
 - Avoid forced triads. Let the content decide how long a list is.
 
@@ -50,7 +50,9 @@ At least one exhibit per major claim, and at most four per post.
 - A source line sits bottom left in small grey text.
 - One message per exhibit, readable in ten seconds.
 - One accent color carries the point. Everything else is neutral grey.
-- In the post, a short bold label ("Exhibit 2") sits above the image. The image carries its own title.
+- In the post, a short bold label ("Exhibit 2") sits above the image, and the image carries its own title.
+- Cite every exhibit in the sentence that relies on it, as "(Exhibit 2)", so the reader knows when to look.
+- Put a one-line italic note under each image that defines terms, states assumptions or confidence, and flags fictional data.
 
 **Palette**
 
@@ -101,19 +103,44 @@ posts/
 - Fictional figures only. No real names, accounts or employers.
 - Everything is shared under the repository's CC BY 4.0 license.
 
-## 7. Pre-publish checklist
+## 7. Measured targets
 
-1. The thesis fits in one sentence, and the hook lands within three sentences.
-2. Every heading makes a claim, and the spine passes through every section.
-3. Every number has a source or is labeled as an estimate.
-4. Each exhibit has an action title, a subtitle with units, a source line and one accent color.
+These bands come from measuring 15 McKinsey articles published in 2026 for structure and a sentence-level sample of one, with the same script that checks our drafts ([style_metrics.py](style/style_metrics.py)). Where a house rule is stricter than McKinsey, the house rule wins. Run the script on every draft before it ships.
+
+| Metric | Target | McKinsey benchmark |
+| --- | --- | --- |
+| Piece length | 900 to 1,200 words | median 2,300 |
+| Paragraph | 3 to 5 sentences, 55 to 85 words | 4 sentences, 76 words |
+| Median sentence | 17 to 22 words | 20 |
+| Sentences over 30 words | 8% to 15% | 13% |
+| Sentences under 12 words | at most 20% | 15% |
+| Passive sentences | at most 10% | 9% |
+| Compound sentences joined by "and" or "but" | at most 15% | 9% |
+| Subordinate clauses per sentence | 0.7 to 1.0 | 0.96 |
+| Verbs per noun | at least 0.55 | 0.60 |
+| Nominalizations ("-tion", "-ment" nouns) | at most 7 per 100 words | 8 |
+| Hedge words | at most 8 per 1,000 (house rule) | 15 |
+| First person | none (house rule) | 1.8 per 1,000 |
+| Reading grade (Flesch-Kincaid) | 11 to 13 | 14 |
+| Headings | 3 to 4.5 per 1,000 words | 3.3 |
+| Exhibits | 1 to 3 per 1,000 words | 0.9 |
+
+Connect ideas with "because", "which" and "so" rather than stacking clauses with "and". Use "can" only for a real capability. Combine runs of short declarative sentences into one sentence with a clear cause or contrast.
+
+## 8. Pre-publish checklist
+
+1. The post opens on a tension made concrete with a number or scene, and the question and thesis land within three sentences.
+2. Every heading makes a claim, parallel sections use "Theme: claim", and the spine passes through every section.
+3. Every number has a source or is labeled as an estimate, and cited statistics carry a date and sample size.
+4. Each exhibit has an action title, a subtitle with units, a source line, one accent color, an inline citation in the text and a note line under it.
 5. No banned phrases, dashes, fragments, royal "we", hedging or arrows.
 6. Examples are retail or fictional, with no employer-specific details or internal figures.
 7. The companion folder exists, its links open signed out, and the post links to it.
 8. The prose has been cut by at least 20% from the first full draft and read aloud once.
-9. The close names a direction and one decision, not a summary.
+9. The close ends on three bold principles and one line on where the argument leads, not a summary.
+10. The draft passes the measured targets in section 7.
 
-## 8. Design kit
+## 9. Design kit
 
 The [style](style) folder holds the visual system so every exhibit and page matches:
 
@@ -126,5 +153,6 @@ The [style](style) folder holds the visual system so every exhibit and page matc
 | [exhibits.py](style/exhibits.py) | Helpers for bar, waterfall, table and scorecard exhibits with title, subtitle and source line built in |
 | [make_samples.py](style/make_samples.py) | Builds the four samples below from fictional figures |
 | [samples](style/samples) | One finished example of each exhibit type |
+| [style_metrics.py](style/style_metrics.py) | Measures a draft against the targets in section 7 (needs spaCy and en_core_web_sm) |
 
 To make a new exhibit, copy `exhibits.py` and `aiplaybooks.mplstyle` next to your script, call the helper that fits the message, and write the action title before anything else.
