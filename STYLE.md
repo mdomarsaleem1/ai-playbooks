@@ -112,3 +112,19 @@ posts/
 7. The companion folder exists, its links open signed out, and the post links to it.
 8. The prose has been cut by at least 20% from the first full draft and read aloud once.
 9. The close names a direction and one decision, not a summary.
+
+## 8. Design kit
+
+The [style](style) folder holds the visual system so every exhibit and page matches:
+
+| File | What it is |
+| --- | --- |
+| [logo.svg](style/logo.svg), [logo-256.png](style/logo-256.png) | The mark: a square with one quarter filled in ledger blue |
+| [palette.png](style/palette.png) | Every color in section 4 with its hex code |
+| [publication-design.png](style/publication-design.png) | The Substack layout, colors and type in one view |
+| [aiplaybooks.mplstyle](style/aiplaybooks.mplstyle) | Matplotlib style file with the fonts, colors and spacing |
+| [exhibits.py](style/exhibits.py) | Helpers for bar, waterfall, table and scorecard exhibits with title, subtitle and source line built in |
+| [make_samples.py](style/make_samples.py) | Builds the four samples below from fictional figures |
+| [samples](style/samples) | One finished example of each exhibit type |
+
+To make a new exhibit, copy `exhibits.py` and `aiplaybooks.mplstyle` next to your script, call the helper that fits the message, and write the action title before anything else.

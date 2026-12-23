@@ -14,7 +14,7 @@ Each folder under `posts/` is named by year, month and topic, and holds a README
 
 ## Style guide
 
-Every post and companion folder follows the [AI Playbooks style guide](STYLE.md): voice, post structure, exhibit design, folder layout and a pre-publish checklist.
+Every post and companion folder follows the [AI Playbooks style guide](STYLE.md): voice, post structure, exhibit design, folder layout and a pre-publish checklist. The [style](style) folder holds the logo, palette, publication design, chart style file, exhibit helpers and samples. The [style](style) folder holds the logo, palette, publication design, chart style file, exhibit helpers and samples.
 
 ## License
 
