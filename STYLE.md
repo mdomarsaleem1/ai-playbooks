@@ -62,6 +62,8 @@ Readers spot machine-written prose by its habits, not its facts. The first two A
 
 **Shape.** Let paragraph length follow the content. A two-sentence paragraph is fine when it carries one fact.
 
+**Detector gate.** Before a post is scheduled or published, run all of its prose through [Sapling's free AI detector](https://sapling.ai/ai-content-detector) (no sign-up, 10 checks a day of up to 5,000 characters, so a 1,200-word post takes two checks) and through Pangram where an account is available. Record each score in the post folder's README. Restyling assistant-drafted prose does not move the score: in December 2026 tests, the Data-to-Revenue opening scored 98.8% AI on Sapling and a heavily restyled version scored 99.8%. The prose that ships has to be written or dictated by the author, with the assistant supplying the outline, numbers, exhibits and fact checks.
+
 ## 4. Exhibits
 
 At least one exhibit per major claim, and at most four per post.
@@ -172,6 +174,7 @@ Connect ideas with "because", "which" and "so" rather than stacking clauses with
 8. The prose has been cut by at least 20% from the first full draft and read aloud once.
 9. The close ends on a next step or a story beat, and style_tells.py reports under 10 habits per 1,000 words.
 10. The draft passes the measured targets in section 7.
+11. Sapling, and Pangram where available, read the prose as human. No post is scheduled while either reads it as mostly AI.
 
 ## 9. Design kit
 
