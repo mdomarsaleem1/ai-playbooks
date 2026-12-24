@@ -13,8 +13,8 @@ This guide sets the writing and design standard for every AI Playbooks post and 
 ## 2. House rules
 
 - No em dashes or en dashes. Use commas, colons, parentheses or a conjunction.
-- No sentence fragments and no two- or three-word sentences in prose. Vary sentence length so the rhythm reads naturally aloud.
-- Impersonal voice by default. Never the royal "we".
+- No sentence fragments and no two- or three-word sentences in prose. Complete sentences of six to ten words are welcome. Vary sentence length so the rhythm reads naturally aloud.
+- Impersonal voice by default, with first person allowed where the author confirms the experience happened. Never the royal "we".
 - Do not call a product or approach "cheap". Describe cost, value or the trade-off precisely.
 - Use retail or fictional examples. No employer-specific details or internal figures.
 - Banned phrases: "in today's fast-paced world", "the rapidly evolving landscape", "delve into", "let's dive in", "it's important to note", "it's worth noting", "tapestry", "game-changer", "unlock", "supercharge", "revolutionize".
@@ -62,7 +62,57 @@ Readers spot machine-written prose by its habits, not its facts. The first two A
 
 **Shape.** Let paragraph length follow the content. A two-sentence paragraph is fine when it carries one fact.
 
-**Detector gate.** Before a post is scheduled or published, run all of its prose through [Sapling's free AI detector](https://sapling.ai/ai-content-detector) (no sign-up, 10 checks a day of up to 5,000 characters, so a 1,200-word post takes two checks) and through Pangram where an account is available. Record each score in the post folder's README. Restyling assistant-drafted prose does not move the score: in December 2026 tests, the Data-to-Revenue opening scored 98.8% AI on Sapling and a heavily restyled version scored 99.8%. The prose that ships has to be written or dictated by the author, with the assistant supplying the outline, numbers, exhibits and fact checks.
+**Detector gate.** Before a post is scheduled or published, run all of its prose through [Sapling's free AI detector](https://sapling.ai/ai-content-detector) (no sign-up, 10 checks a day of up to 5,000 characters, so a 1,200-word post takes two checks) and through Pangram where an account is available. Record each score in the post folder's README. Restyling assistant-drafted prose does not move the score: in December 2026 tests, the Data-to-Revenue opening scored 98.8% AI on Sapling and a heavily restyled version scored 99.8%. Section 3b sets out the full workflow, gate order and stop rule.
+
+## 3b. Writing that reads as human
+
+This is the workflow for producing prose that a reader, and an AI detector, takes as human. The assistant does the writing. The author's dictated answers are an optional shortcut, not a requirement.
+
+**What detectors measure.** Two families. Perplexity tools (GPTZero, Fast-DetectGPT) score how predictable each next word is and how much sentence length varies. Trained classifiers (Sapling, Pangram, Desklib) learn the overall shape of model-written text and are hard to move by swapping phrases. Section 3a removes the habits readers notice; this section is about the deeper pattern detectors notice.
+
+**What December 2026 testing showed.** The original Data-to-Revenue opening scored 98.8% AI on Sapling. Eight rewrites in different voices (conversational, scene with dialogue, lowercase chat, anecdote, dense specifics) all scored 99.4% to 100% AI on Sapling or ZeroGPT. A Paul Graham essay scored 0.8% on Sapling and 0% on ZeroGPT; a 2026 McKinsey article scored 99.5% on Sapling. Plan for the stop rule in step 6.
+
+
+### Patterns and counter-patterns
+
+| AI pattern | Evidence | Human counter-pattern | Rule here |
+|---|---|---|---|
+| Uniform, predictable wording (low perplexity, low burstiness) | Perplexity detectors score this directly ([Pangram](https://pangram.com/blog/why-perplexity-and-burstiness-fail-to-detect-ai), [GPTZero](https://gptzero.me/news/how-ai-detectors-work)) | Mix 6-to-10-word complete sentences with some over 30; prefer the accurate, less obvious word | Flow and rhythm; section 7 sentence bands |
+| Noun-heavy, information-dense prose | LLMs use nominalizations at 1.5 to 2 times the human rate ([CMU, Reinhart et al.](https://arxiv.org/abs/2410.16107)) | Make people and verbs the subjects ("the stylists read their clients"), not abstractions ("client insight generation") | Section 7: at most 7 nominalizations per 100 words, 0.55 verbs per noun |
+| Trailing "-ing" clauses ("reflecting the significance of...") | Present participle clauses at 2 to 5 times the human rate (CMU); "hazy trailing clauses" in Wikipedia's AI-cleanup guide ([TechCrunch](https://techcrunch.com/2025/11/20/the-best-guide-to-spotting-ai-writing-comes-from-wikipedia/)) | End the sentence on the fact; give the consequence its own sentence with a real subject | 3a Endings |
+| Too few ordinary passives | GPT-4o used agentless passives at half the human rate (CMU) | Allow a plain passive where the actor doesn't matter ("the offer went out twice") | Section 7 passive cap stays at 10%; don't drive it to zero |
+| Style words ("delve", "tapestry", "intricate", "palpable") | Excess-vocabulary shift puts at least 13.5% of 2024 biomedical abstracts as LLM-processed ([Kobak et al.](https://arxiv.org/abs/2406.07016v5)); "tapestry" about 150 times the human rate (CMU) | Plain words; name the thing | Language to avoid |
+| Generic importance claims ("a pivotal moment", "a broader movement") and stock descriptors | Wikipedia AI-cleanup guide (TechCrunch) | The number or the consequence that makes it matter | 3a Banned framings, Empty intensifiers |
+| Formulaic dashes and stacked parallel clauses | Wikipedia AI-cleanup guide ([FlowingData](https://flowingdata.com/2025/10/20/signs-of-ai-writing-on-wikipedia/)) | Commas, colons, a second sentence | House rule: no em dashes; 3a Contrasts |
+| Lists of three, tidy summary closes, bold principles | Our own habit counter: first two drafts about 29 habits per 1,000 words against 8 for a McKinsey article | Let content set list length; end on the reader's next step | 3a Close; style_tells.py |
+
+**Where the house style and the detectors pull against each other.** The house rules ask for impersonal voice, no short sentences and dense McKinsey-style prose. The research above describes the LLM signature as dense, noun-heavy and smooth, and Sapling scored a 2026 McKinsey article 99.5% AI. When a post must pass a detector, loosen three things: allow first person where the author confirms the experience, allow complete sentences of six to ten words, and favor verbs over nouns.
+
+### Steps
+
+1. **Plan.** Fix the title, thesis, section headings, every number and every exhibit first. These do not change during rewriting.
+2. **Draft each section in the target voice.** Apply 3a, plus:
+   - Open on a person doing something, or a number, never on a claim.
+   - Vary sentence length on purpose: some complete sentences of 6 to 10 words, some over 30, and no fragments.
+   - Make people and verbs the subjects; cut nominalizations and trailing "-ing" clauses.
+   - Use at most one list of three per section; break the rest into uneven pairs or single items.
+   - Prefer the plain, slightly unexpected word over the safe one ("wince", "clearance patio chairs") when it is accurate.
+   - Name concrete things: a weekday, a product, a role, a place.
+   - No tidy wrap-up sentence at the end of a paragraph.
+   - First-person claims about the author's own experience go in only after the author confirms them.
+3. **Score every paragraph on Desklib** (on the author's Mac: `~/muse/ai-detector/.venv/bin/python ~/muse/ai-detector/score.py draft.md`). Rewrite any paragraph above 0.5. Ignore the Fast-DetectGPT column until it is recalibrated; it scored the Paul Graham essay as more machine-like than an AI draft.
+4. **Rewrite only flagged paragraphs.** Keep the facts, numbers, exhibit references and the paragraph's job. Change the order of sentences, the angle of the example, the verbs and the rhythm. Three rounds at most per paragraph.
+5. **Gate, in this order.**
+   - Desklib: every paragraph under 0.5 (lenient; a pass here is necessary, not sufficient).
+   - ZeroGPT (free, no sign-up): whole text under 50% AI. It agrees with Sapling on the calibration passages. Do not use QuillBot or Scribbr; they scored an AI draft 0% AI.
+   - Sapling (10 free checks a day): whole text under 50% AI, run once per finished post.
+   - Pangram, where an account exists.
+   Record every score in the post folder's README.
+6. **Stop rule.** If the post still fails Sapling after the rewrite rounds, pick one:
+   - **Dictation shortcut:** the author answers 8 to 10 questions (one per section) in their own words; the assistant keeps those sentences, orders and trims them, and adds numbers and exhibits.
+   - **Publish with disclosure:** add one line under the subtitle, for example "Drafted with AI assistance; argument, numbers and exhibits checked by the author." Readers who run a detector then see a match with what the post says about itself.
+
+**Never** add typos, nonsense words, swapped characters, invisible characters or paraphraser "humanizer" tools to lower a score. The goal is better writing, not a fooled detector.
 
 ## 4. Exhibits
 
@@ -147,20 +197,20 @@ These bands come from measuring 15 McKinsey articles published in 2026 for struc
 | Paragraph | 3 to 5 sentences, 55 to 85 words | 4 sentences, 76 words |
 | Median sentence | 17 to 22 words | 20 |
 | Sentences over 30 words | 3% to 15% | 13% |
-| Sentences under 12 words | at most 20% | 15% |
+| Sentences under 12 words | 10% to 30% | 15% |
 | Passive sentences | at most 10% | 9% |
 | Compound sentences joined by "and" or "but" | at most 15% | 9% |
 | Subordinate clauses per sentence | 0.7 to 1.0 | 0.96 |
 | Verbs per noun | at least 0.55 | 0.60 |
 | Nominalizations ("-tion", "-ment" nouns) | at most 7 per 100 words | 8 |
 | Hedge words | at most 8 per 1,000 (house rule) | 15 |
-| First person | none (house rule) | 1.8 per 1,000 |
+| First person | only for experience the author confirms | 1.8 per 1,000 |
 | Reading grade (Flesch-Kincaid) | 9 to 12 | 14 |
 | Headings | 3 to 4.5 per 1,000 words | 3.3 |
 | Exhibits | 1 to 3 per 1,000 words | 0.9 |
 | Machine-writing habits ([style_tells.py](style/style_tells.py)) | under 10 per 1,000 words | 8 (one article) |
 
-Connect ideas with "because", "which" and "so" rather than stacking clauses with "and". Use "can" only for a real capability. Combine runs of short declarative sentences into one sentence with a clear cause or contrast.
+Connect ideas with "because", "which" and "so" rather than stacking clauses with "and". Use "can" only for a real capability. Favor verbs over nouns: make people the subjects of sentences. Short complete sentences are fine between longer ones; combine them only when three or more run in a row.
 
 ## 8. Pre-publish checklist
 
@@ -174,7 +224,7 @@ Connect ideas with "because", "which" and "so" rather than stacking clauses with
 8. The prose has been cut by at least 20% from the first full draft and read aloud once.
 9. The close ends on a next step or a story beat, and style_tells.py reports under 10 habits per 1,000 words.
 10. The draft passes the measured targets in section 7.
-11. Sapling, and Pangram where available, read the prose as human. No post is scheduled while either reads it as mostly AI.
+11. The post passes the detector gate in section 3b, or carries the disclosure line from that section's stop rule.
 
 ## 9. Design kit
 
