@@ -21,7 +21,7 @@ A review that takes one AI initiative through its whole lifecycle in five stages
 ## The five stages
 
 1. **Money:** the one P&L line the initiative moves, and who owns it.
-2. **Math:** sizing and P&L Leverage, the annual benefit divided by the full cost.
+2. **Math:** sizing and P&L multiple, the annual benefit divided by the full cost.
 3. **Machine:** what the system needs to run reliably in production.
 4. **Measure:** the holdout that proves the return, designed before launch.
 5. **Portfolio:** scale, fix or stop against thresholds set in advance.

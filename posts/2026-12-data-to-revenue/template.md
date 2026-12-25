@@ -12,7 +12,7 @@ This template reviews one AI initiative across its whole lifecycle, the way a di
 
 *Template note: one paragraph on whether the initiative should be funded, then exactly three issues in order of urgency, each with its number. Someone who reads only this section should know the decision and its condition.*
 
-The propensity model earns funding: it moves one clear P&L line, its P&L Leverage is about 20, and a holdout can prove the return within three campaigns. The decision is to fund the build and scale only after the holdout confirms a relative lift of at least 8 percent.
+The propensity model earns funding: it moves one clear P&L line, its P&L multiple is about 20, and a holdout can prove the return within three campaigns. The decision is to fund the build and scale only after the holdout confirms a relative lift of at least 8 percent.
 
 The first issue is attribution. Marketing and the CRM team both plan to report the same incremental revenue, which would count each dollar twice. One owner has to be named before the first campaign.
 
@@ -27,7 +27,7 @@ The third issue is the holdout cost. Holding out 5 percent of members gives up a
 | Stage | Grade | Why | Gate to pass |
 | --- | --- | --- | --- |
 | 1. Money | A | Moves campaign conversion, one node of the revenue tree, with a clear data advantage in purchase history | Maps to one P&L node with a named owner |
-| 2. Math | A | About $12.2M a year of added revenue against a $0.6M build and run cost, a P&L Leverage of about 20 | Leverage of at least 10 |
+| 2. Math | A | About $12.2M a year of added revenue against a $0.6M build and run cost, a P&L multiple of about 20 | Multiple of at least 10 |
 | 3. Machine | B minus | Latency, monitoring, fallback and an owner are designed in; drift detection is missing | Every production item has an owner and a date |
 | 4. Measure | B | A 5 percent holdout is planned; attribution between two teams is unsettled | Holdout and single attribution owner agreed before launch |
 | 5. Portfolio | Pending | Scale, fix or stop thresholds are set; the decision waits on three campaigns of results | Holdout result against preset thresholds |
@@ -46,7 +46,7 @@ The third issue is the holdout cost. Holding out 5 percent of members gives up a
 
 ## 3. Math: size the opportunity before building
 
-*Template note: show the baseline rate, the addressable volume, a realistic improvement and the unit economics, then divide the annual benefit by the full cost to build and run the system. That ratio is the P&L Leverage. Ten is a sensible starting bar; below three the initiative is a technology project with limited financial return.*
+*Template note: show the baseline rate, the addressable volume, a realistic improvement and the unit economics, then divide the annual benefit by the full cost to build and run the system. That ratio is the P&L multiple. Ten is a sensible starting bar; below three the initiative is a technology project with limited financial return.*
 
 | Input | Value | Source |
 | --- | --- | --- |
@@ -58,9 +58,9 @@ The third issue is the holdout cost. Holding out 5 percent of members gives up a
 | Added buyers per campaign | 12,000 | 4,000,000 × 2% × 15% |
 | Added revenue per year | $12.2M | 12,000 × $85 × 12 |
 | Full cost to build and run, first year | $0.6M | Build estimate plus one year of running cost |
-| **P&L Leverage** | **About 20** | $12.2M ÷ $0.6M |
+| **P&L multiple** | **About 20** | $12.2M ÷ $0.6M |
 
-The 15 percent lift is the input most likely to be optimistic. At half that lift the leverage is still about 10, so the initiative clears the bar even if the estimate is wrong by a factor of two.
+The 15 percent lift is the input most likely to be optimistic. At half that lift the multiple is still about 10, so the initiative clears the bar even if the estimate is wrong by a factor of two.
 
 ## 4. Machine: design for production from the start
 
@@ -100,7 +100,7 @@ A 2 percent holdout gives up less revenue (about $20,000 per campaign) but can o
 | Lift between 4 and 8 percent | Fix: revisit features and offer design, rerun for three campaigns |
 | Lift below 4 percent | Stop and return the remaining budget |
 
-| Proposal | Annual benefit | Cost | P&L Leverage | Decision |
+| Proposal | Annual benefit | Cost | P&L multiple | Decision |
 | --- | --- | --- | --- | --- |
 | Loyalty propensity model | $12.2M | $0.6M | About 20 | Fund, then scale on the holdout result |
 | Personal-stylist model (30,000 clients, 12 percent conversion, 5 percent relative lift) | About $0.18M | $0.6M | About 0.3 | Do not build at this cost; run a focused test only if the model sees patterns the stylists miss |
