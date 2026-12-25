@@ -2,8 +2,37 @@
 
 This guide sets the writing and design standard for every AI Playbooks post and its companion folder. A post that follows it reads as one continuous argument, shows its evidence in clean exhibits, and leaves the reader with one decision they can act on this week.
 
+## Core principles
+
+These principles govern every post and come before the rest of this guide. Where one of them clashes with an article rule below (a concrete opening, paragraphs that end on a fact, varied paragraph shape, no royal "we"), the article rule wins.
+
+**Reader.** Readers are time-constrained, risk-averse leaders, some technical and some not, so every sentence has to work for both.
+
+**Order.** Lead with the answer. Order the piece by the reader's decision path (recommendation, reasons, evidence, implications, alternatives, actions), never by the order in which the work was done. One governing thought runs through the post, the section openings alone make the case, and each point answers the question raised above it. Never force three parts or symmetry: let the evidence set the structure, with uneven sections where one point needs more proof.
+
+**Three-depth read test.** The first paragraph gives the decision, the headings plus first sentences give the argument, and the full text gives the evidence.
+
+**Paragraphs.** A working paragraph carries a point, the reason for it, named and dated evidence, and what it implies, and it ends in a position that makes the next paragraph necessary. Vary the order and length of those parts from paragraph to paragraph so they never settle into one template (section 3b). Background sits in its own context section. Write one idea per sentence, close each idea before the next opens, and give each idea full treatment in one place.
+
+**Claims and numbers.** Invent no number, date, owner or commitment: leave it out or mark it [Pending]. A proposal reads as a proposal until someone has signed it off. Do not put "may", "might", "could", "somewhat" or "largely" on a claim; give the measured result, or a range with a confidence level and a date ("about 4 million members as of December 2026, medium confidence"). Every number carries its source, method and as-of date. Replace general statements with facts, numbers or named outcomes, because an untraceable number hurts more than a plain qualitative statement.
+
+**Terms.** Spell out each acronym on first use, define each term once and keep its meaning fixed, and repeat the noun when a pronoun would reach back more than one sentence. Write "to" for ranges ("Q1 to Q3").
+
+**Sources.** Put each link inside the sentence that cites it. Posts carry no separate Sources or References block.
+
+**Actors.** Use active voice with a named actor, and describe people by their work function.
+
+**Sentences about the post.** Leave them out: no throat-clearing ("In this section"), no forward references ("as discussed below"), no headings that narrate structure. Name the topic directly in each heading.
+
+**Constructions to avoid.** Dramatized endings (state the risk plainly), negative parallelism ("not X, but Y": state Y), clever symmetric or FAQ-style headings, filler ("Here's the thing", "In a nutshell", "The rule is simple"), decorative triads, mirrored sections, repeated openings and canned conclusions.
+
+**Banned words.** leverage, utilize, in order to, synergies, holistic, robust, deep dive, move the needle, going forward, moving forward, as it matures, in due course, to come, it should be noted, key takeaway, unlock value, drive alignment, transformative journey, seamless experience, navigate the landscape, foster collaboration, ultimately, in conclusion, comprehensive framework, various, a lot of, at the end of the day, basically, very, really, facilitate, empower, spearhead, streamline, underscore, showcase, pivotal, crucial, intricate, vibrant, additionally, consequently, that being said.
+
+**Before publishing.** The answer comes first, the three-depth test passes, no dash, hedge or banned word remains, every number is sourced and dated, and the author reads the post aloud, rewrites anything they would not say, owns the thesis and final language, and approves it.
+
 ## 1. Voice
 
+- Match the author's own writing samples, which the author keeps privately alongside the drafting files. Copy their rhythm, sentence length and plain verbs, and copy none of their personal details.
 - Write as a practitioner who has done the work. The reader should sense real failure modes and know where the money sits.
 - State a judgment directly when the evidence supports it, and label estimates as estimates with a confidence level.
 - Credit what teams already do well before naming the gap, because fairness earns the right to critique. Do it with a fact ("its weekly reports are good"), not a "X is not the problem" line.
@@ -19,6 +48,7 @@ This guide sets the writing and design standard for every AI Playbooks post and 
 - Use retail or fictional examples. No employer-specific details or internal figures.
 - Banned phrases: "in today's fast-paced world", "the rapidly evolving landscape", "delve into", "let's dive in", "it's important to note", "it's worth noting", "tapestry", "game-changer", "unlock", "supercharge", "revolutionize".
 - Replace hedging verbs ("might", "could", "may suggest") with a stated judgment, or drop the claim.
+- Write "to" for ranges ("1926 to 2016").
 - No arrows or symbols in prose. Write "Money, Math, Machine and Measure", not "Money → Math".
 
 ## 3. Structure of a post
@@ -52,7 +82,7 @@ Readers spot machine-written prose by its habits, not its facts. The first two A
 
 **Endings.** End a paragraph on its last fact. Never add a moral, a "which raises confidence" tail or a line about what the paragraph proved.
 
-**Contrasts.** At most one "rather than" or "X, not Y" reframe and one ", while" contrast per section.
+**Contrasts.** No "not X, but Y" reframes (core principles). At most one "rather than" and one ", while" contrast per section.
 
 **Close.** End the post on the reader's next step, written as something they can do this week, or on the last beat of the story. No bold principles, no summary of the moves, no line about what will compound or decide the future.
 
@@ -95,6 +125,8 @@ This is the workflow for producing prose that a reader, and an AI detector, take
    - Open on a person doing something, or a number, never on a claim.
    - Vary sentence length on purpose: some complete sentences of 6 to 10 words, some over 30, and no fragments.
    - Make people and verbs the subjects; cut nominalizations and trailing "-ing" clauses.
+   - Never chain participles at the end of a sentence ("ensuring scalability, driving adoption"). Give each consequence its own sentence with a real subject.
+   - Never write three medium sentences of 12 to 16 words in a row; break the run with a short sentence or a long one.
    - Use at most one list of three per section; break the rest into uneven pairs or single items.
    - Prefer the plain, slightly unexpected word over the safe one ("wince", "clearance patio chairs") when it is accurate.
    - Name concrete things: a weekday, a product, a role, a place.
@@ -119,7 +151,7 @@ This is the workflow for producing prose that a reader, and an AI detector, take
 At least one exhibit per major claim, and at most four per post.
 
 **Rules for every exhibit**
-- The title is a full-sentence action title that states the finding ("Only a quarter of net worth can be reached within days"), never a label ("Figure 1: Net worth").
+- The title is a full-sentence action title of at most 90 characters that states the finding with its subject first ("Only a quarter of net worth can be reached within days"), never a label ("Figure 1: Net worth").
 - A one-line subtitle gives the subject and the units.
 - A source line sits bottom left in small grey text.
 - One message per exhibit, readable in ten seconds.
@@ -198,6 +230,7 @@ These bands come from measuring 15 McKinsey articles published in 2026 for struc
 | Median sentence | 17 to 22 words | 20 |
 | Sentences over 30 words | 3% to 15% | 13% |
 | Sentences under 12 words | 10% to 30% | 15% |
+| Runs of three medium sentences (12 to 16 words) | none | not measured |
 | Passive sentences | at most 10% | 9% |
 | Compound sentences joined by "and" or "but" | at most 15% | 9% |
 | Subordinate clauses per sentence | 0.7 to 1.0 | 0.96 |
@@ -225,6 +258,7 @@ Connect ideas with "because", "which" and "so" rather than stacking clauses with
 9. The close ends on a next step or a story beat, and style_tells.py reports under 10 habits per 1,000 words.
 10. The draft passes the measured targets in section 7.
 11. The post passes the detector gate in section 3b, or carries the disclosure line from that section's stop rule.
+12. The core principles hold: answer first, three-depth test, acronyms spelled out, links inside citing sentences with no Sources block, and no banned word.
 
 ## 9. Design kit
 
